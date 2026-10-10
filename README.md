@@ -4,13 +4,6 @@ Site de portfólio fictício de uma consultora de imagem e personal stylist. Des
 
 > Projeto pessoal de estudo, construído como prática de fundamentos de front-end: estruturação semântica, estilização com variáveis CSS, manipulação do DOM e uso de `IntersectionObserver`.
 
-<img width="1902" height="905" alt="image" src="https://github.com/user-attachments/assets/eb85e3e7-f26d-4a4b-bd37-27bb860e9fe9" />
-<img width="1902" height="905" alt="image" src="https://github.com/user-attachments/assets/8fb33664-0945-410b-bb89-9de134ca5e9d" />
-<img width="1904" height="907" alt="image" src="https://github.com/user-attachments/assets/432badbd-2d56-4f21-9f4d-c2232b3e9100" />
-<img width="1898" height="909" alt="image" src="https://github.com/user-attachments/assets/1adaa41c-6cd6-4ed1-88a1-a2c4d27f1c4b" />
-
-
-
 ---
 
 ## 🔗 Demo
