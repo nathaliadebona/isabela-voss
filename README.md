@@ -4,6 +4,8 @@ Site de portfólio fictício de uma consultora de imagem e personal stylist. Des
 
 > Projeto pessoal de estudo, construído como prática de fundamentos de front-end: estruturação semântica, estilização com variáveis CSS, manipulação do DOM e uso de `IntersectionObserver`.
 
+<img width="2150" height="8914" alt="nathaliadebona github io_isabela-voss_" src="https://github.com/user-attachments/assets/9ae895ae-1fbf-4c74-9b0d-a8e59db76719" />
+
 ---
 
 ## 🔗 Demo
